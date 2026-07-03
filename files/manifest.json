@@ -1,0 +1,14 @@
+{
+  "name": "Torwart-Dossier",
+  "short_name": "Torwart",
+  "description": "Trainingsplan, Essensplan und Kalorien-/Makro-Tracker für Torwarttraining",
+  "start_url": "./torwart-dossier.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A100D",
+  "theme_color": "#0A100D",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
